@@ -22,20 +22,23 @@ public class countingSort {
                 max=A[i];
             }
         }
+        //initilizing C arr , a Count arr , filling it with 0
         int C[]=new int[max+1];
         for(int i=0 ; i<C.length;i++)
         {
             C[i]=0;
         }
+        // counting the ocuurance of elements
         for(int i=0 ; i<n ;i++)
         {
             C[A[i]]++;
         }
+        //prefix sum here
         for(int i=1 ; i<C.length;i++)
         {
             C[i]+=C[i-1];
         }
-
+        // new final arr B 
         int[] B=new int[n];
         for(int i=n-1 ; i>=0 ; i--)
         {
