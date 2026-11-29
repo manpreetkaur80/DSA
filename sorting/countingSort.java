@@ -1,7 +1,7 @@
 import java.util.*;
 public class countingSort {
     public static void main(String[] args) {
-        int arr[]={2,5,3,0,2,3,03};
+        int arr[]={2,5,3,0,2,3,0,3};
         int ans[]=countSort(arr);
         System.out.println("ans : "+Arrays.toString(ans));
     }
