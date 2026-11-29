@@ -2,15 +2,15 @@ import java.util.*;
 class quickSort{
     public static void main(String[] args) {
         int[] arr = {64, 34, 25, 12, 22, 11, 90};
-        quickSort(arr, 0, arr.length - 1);
+        quickSorting(arr, 0, arr.length - 1);
         System.out.println("Sorted array: " + Arrays.toString(arr));
 
     }
-    static void quickSort(int[] arr, int low, int high) {
+    static void quickSorting(int[] arr, int low, int high) {
         if (low < high) {
             int pi = partition(arr, low, high);
-            quickSort(arr, low, pi - 1);
-            quickSort(arr, pi + 1, high);
+            quickSorting(arr, low, pi - 1);
+            quickSorting(arr, pi + 1, high);
         }
     }
     static int partition(int[] arr, int low, int high){

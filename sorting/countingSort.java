@@ -27,10 +27,18 @@ public class countingSort {
         {
             C[i]=0;
         }
+        for(int i=0 ; i<n ;i++)
+        {
+            C[A[i]]++;
+        }
+        for(int i=0 ; i<=C.length;i++)
+        {
+            C[i]=+C[i-1];
+        }
 
-
-        int[] ans=new int[n];
-        return ans;
+        int[] B=new int[n];
+            
+        return B;
     }
 
 }
