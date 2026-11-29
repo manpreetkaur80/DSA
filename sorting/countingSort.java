@@ -15,7 +15,7 @@ public class countingSort {
 
         // first of all I am finding max element of the array , A
         int max=A[0];
-        for(int i=0; i <=n ;i++)
+        for(int i=0; i <n ;i++)
         {
             if(A[i]>max)
             {
@@ -23,7 +23,7 @@ public class countingSort {
             }
         }
         int C[]=new int[max+1];
-        for(int i=0 ; i<=C.length;i++)
+        for(int i=0 ; i<C.length;i++)
         {
             C[i]=0;
         }
@@ -31,9 +31,9 @@ public class countingSort {
         {
             C[A[i]]++;
         }
-        for(int i=0 ; i<=C.length;i++)
+        for(int i=1 ; i<C.length;i++)
         {
-            C[i]=+C[i-1];
+            C[i]+=C[i-1];
         }
 
         int[] B=new int[n];
