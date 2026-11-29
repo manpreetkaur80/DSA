@@ -37,7 +37,11 @@ public class countingSort {
         }
 
         int[] B=new int[n];
-            
+        for(int i=n-1 ; i>=0 ; i--)
+        {
+            B[C[A[i]]-1]=A[i];
+            C[A[i]]--;
+        }    
         return B;
     }
 
