@@ -12,8 +12,22 @@ public class countingSort {
         {
             return new int[0];
         }
+
+        // first of all I am finding max element of the array , A
         int max=A[0];
-            
+        for(int i=0; i <=n ;i++)
+        {
+            if(A[i]>max)
+            {
+                max=A[i];
+            }
+        }
+        int C[]=new int[max+1];
+        for(int i=0 ; i<=C.length;i++)
+        {
+            C[i]=0;
+        }
+
 
         int[] ans=new int[n];
         return ans;
