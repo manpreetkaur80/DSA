@@ -13,14 +13,7 @@ public class radixSort {
                 max=arr[i];
             }
         }
-        for(int exp=1 ; arr.length/exp<0 ; exp*=10)
-        {
-            countSort(arr,exp);
-        }
-        return arr.length;
+       
     }
-    public static int countSort(int arr[], int exp)
-    {
-        return exp;
-    }
+   
 }
