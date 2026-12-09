@@ -30,14 +30,7 @@ public class radixSort {
     for(int i=0 ; i<arr.length;i++)
     {
         int dig=(arr[i]/exp)%10;
-
-        for(int j=0 ; j<count.length;j++)
-        {
-            if(j==dig)
-            {
-                count[j]++;
-            }
-        }
+        count[dig]++;
     }
     
 
