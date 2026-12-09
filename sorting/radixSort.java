@@ -26,14 +26,24 @@ public class radixSort {
     }
    public static int countSort(int arr[], int exp)
    {
+    
+    int output[] = new int[arr.length];
     int count[]=new int[10];
     for(int i=0 ; i<arr.length;i++)
     {
         int dig=(arr[i]/exp)%10;
         count[dig]++;
     }
-    
+    for(int i=1 ; i<count.length;i++)
+    {
+        count[i]+=count[i-1];
+        
+    }
+    for(int i=0 ; i<count.length;i++)
+    {
 
+    }
+    int output[] = new int[arr.length];
     return arr[1];
    }
 }
