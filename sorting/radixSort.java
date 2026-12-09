@@ -18,9 +18,29 @@ public class radixSort {
             int temp=max;
        for(int exp=1; temp>0;exp*=10)
        {
+        countSort(arr,exp);
         temp=temp/10;
+        
        }
        return arr[1];
     }
-   
+   public static int countSort(int arr[], int exp)
+   {
+    int count[]=new int[10];
+    for(int i=0 ; i<arr.length;i++)
+    {
+        int dig=(arr[i]/exp)%10;
+
+        for(int j=0 ; j<count.length;j++)
+        {
+            if(j==dig)
+            {
+                count[j]++;
+            }
+        }
+    }
+    
+
+    return arr[1];
+   }
 }
