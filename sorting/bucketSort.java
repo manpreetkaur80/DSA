@@ -1,11 +1,12 @@
-import java.util.ArrayList;
+import java.lang.reflect.Array;
+import java.util.*;
 import java.util.List;
 
 public class bucketSort {
     public static void main(String[] args) {
         double arr[]={0.78, 0.17, 0.39, 0.26, 0.72, 0.94, 0.21, 0.12, 0.23, 0.68};
         bucket(arr);
-
+        System.out.println(Arrays.toString(arr));
     }
     public static void bucket(double arr[])
     {
@@ -25,14 +26,26 @@ public class bucketSort {
         for(int i=0 ; i<bucketarr.length;i++)
         {
            if (bucketarr[i].size() > 1) {
-    insertion(bucketarr[i]);
-}
+             insertion(bucketarr[i]);
         }
+        }
+
+        int index = 0;
+
+for (int i = 0; i < bucketarr.length; i++) {
+
+    for (int j = 0; j < bucketarr[i].size(); j++) {
+
+        arr[index] = bucketarr[i].get(j);
+
+        index++;
+    }
+}
 
     }
     public static void insertion(List<Double> bucketarr)
     {
-        for(int i=0 ; i<bucketarr.size();i++)
+        for(int i=1 ; i<bucketarr.size();i++)
         {
             double key=bucketarr.get(i);
             int j=i-1;
