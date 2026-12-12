@@ -18,10 +18,32 @@ public class bucketSort {
 
         for(int i=0 ; i<arr.length;i++)
         {
-            int index=(int) arr[i]*n;
+            int index=(int)( arr[i]*n);
             bucketarr[index].add(arr[i]);
         }
-        System.out.println(bucketarr);
        
+        for(int i=0 ; i<bucketarr.length;i++)
+        {
+           if (bucketarr[i].size() > 1) {
+    insertion(bucketarr[i]);
+}
+        }
+
+    }
+    public static void insertion(List<Double> bucketarr)
+    {
+        for(int i=0 ; i<bucketarr.size();i++)
+        {
+            double key=bucketarr.get(i);
+            int j=i-1;
+
+            while(j>=0 &&bucketarr.get(j)>key )
+            {
+                bucketarr.set(j+1, bucketarr.get(j));
+                j--;
+            }
+
+            bucketarr.set(j+1, key);
+        }
     }
 }
