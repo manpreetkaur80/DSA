@@ -1,6 +1,4 @@
-import java.lang.reflect.Array;
 import java.util.*;
-import java.util.List;
 
 public class bucketSort {
     public static void main(String[] args) {
@@ -11,18 +9,22 @@ public class bucketSort {
     public static void bucket(double arr[])
     {
         int n=arr.length;
+        //initializing emty list , of bbuckets
         List<Double> bucketarr[]=new ArrayList[n];
         
+        //creating individual arraylist inside list
           for (int i = 0; i < n; i++) {
             bucketarr[i] = new ArrayList<>();
         }
 
+        //adding element to the buckets 
         for(int i=0 ; i<arr.length;i++)
         {
             int index=(int)( arr[i]*n);
             bucketarr[index].add(arr[i]);
         }
        
+        //for each bucket we are calling insertion sort 
         for(int i=0 ; i<bucketarr.length;i++)
         {
            if (bucketarr[i].size() > 1) {
@@ -30,6 +32,8 @@ public class bucketSort {
         }
         }
 
+
+        //merging buckets 
         int index = 0;
 
 for (int i = 0; i < bucketarr.length; i++) {
@@ -45,6 +49,7 @@ for (int i = 0; i < bucketarr.length; i++) {
     }
     public static void insertion(List<Double> bucketarr)
     {
+        //individual array list inside , list bucket , 
         for(int i=1 ; i<bucketarr.size();i++)
         {
             double key=bucketarr.get(i);
