@@ -22,7 +22,7 @@ public class insertionAtPos {
         }
         
         int pos=2;
-        int data=4;
+        int data=1000;
         Node newNode=new Node(data);
         Node cur=head;
         for(int i=1 ; i<pos-1 && cur!=null;i++){
@@ -32,7 +32,7 @@ public class insertionAtPos {
         cur.next=newNode;
         System.out.println("\n after insertion");
 
-        te
+        temp=head;
        while (temp != null) {
             System.out.print(temp.data);
             if (temp.next != null)
