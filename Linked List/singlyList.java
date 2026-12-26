@@ -21,10 +21,11 @@ public class singlyList {
         //     temp=temp.next;
         //  }
         //  while(temp.next!=null);
-        while(head!=null)
-        {
-            System.out.println(temp.data);
-            temp=temp.next;
+       while (head != null) {
+            System.out.print(head.data);
+            if (head.next != null)
+                System.out.print(" -> ");
+            head = head.next;
         }
         
     }
