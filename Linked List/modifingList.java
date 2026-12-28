@@ -27,6 +27,13 @@ public class modifingList {
             }
             System.out.println(Arrays.toString(arr));
        
-
-    }
+            for(int i=0 ; i<arr.length;i++){
+                for(int j=arr.length-1;j>=0;j--){
+                        int val=arr[i];
+                        arr[i]=arr[j]-arr[i];
+                        arr[j]=val;
+                    }
+            }
+             System.out.println(Arrays.toString(arr));
+        }
 }
