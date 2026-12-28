@@ -16,8 +16,17 @@ public class modifingList {
        head.next.next=new Node(5);
        head.next.next.next=new Node(3);
        head.next.next.next.next=new Node(6);
-       
-       int[] arr=new int[10];
+        
+       head.next.next.next.next.next=new Node(10);
+       int count=0;
+       Node curr = head;
+
+        while (curr != null) {
+            count++;
+            curr = curr.next;
+        }
+
+       int[] arr=new int[count];
        Node temp=head;
         arr[0]=head.data;
             for(int i=1; i<arr.length&&temp.next!=null;i++){
@@ -27,13 +36,13 @@ public class modifingList {
             }
             System.out.println(Arrays.toString(arr));
        
-            for(int i=0 ; i<arr.length;i++){
-                for(int j=arr.length-1;j>=0;j--){
-                        int val=arr[i];
-                        arr[i]=arr[j]-arr[i];
-                        arr[j]=val;
-                    }
-            }
+          for (int i = 0, j = arr.length - 1; i < j; i++, j--) {
+
+                 int val = arr[i];
+                arr[i] = arr[j] - arr[i];
+                arr[j] = val;
+}
              System.out.println(Arrays.toString(arr));
-        }
+                
+            }
 }
