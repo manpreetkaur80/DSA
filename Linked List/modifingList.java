@@ -29,13 +29,14 @@ public class modifingList {
        int[] arr=new int[count];
        Node temp=head;
         arr[0]=head.data;
+        //copy elements to the array
             for(int i=1; i<arr.length&&temp.next!=null;i++){
                 
                 temp=temp.next;
                 arr[i]=temp.data;
             }
             System.out.println(Arrays.toString(arr));
-       
+       //count the values
           for (int i = 0, j = arr.length - 1; i < j; i++, j--) {
 
                  int val = arr[i];
@@ -46,7 +47,7 @@ public class modifingList {
                 
         Node temp2 = head;
         int index = 0;
-
+//copy back too the list
         while (temp2 != null) {
             temp2.data = arr[index];
 
