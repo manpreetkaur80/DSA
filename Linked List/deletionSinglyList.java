@@ -38,17 +38,16 @@ public class deletionSinglyList {
 
     }
     public static void deletePos(Node head){
-        Node temp=head;
-        Node prev=null;
-        int pos=2;
+    Node temp=head;
+    Node prev=null;
+    int pos=2;
       for(int i=0 ; i<pos-1 & temp!=null;i++){
         prev=temp;
         temp=temp.next;
       }
       prev.next=temp.next;
       temp=null;
-      System.out.println("\n after deletion\n");
-        
+      System.out.println("\n after deletion\n");  
     }
     public static void main(String[] args) {
            Node head=new Node(10);
