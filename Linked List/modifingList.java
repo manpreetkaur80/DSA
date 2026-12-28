@@ -44,5 +44,21 @@ public class modifingList {
 }
              System.out.println(Arrays.toString(arr));
                 
-            }
+        Node temp2 = head;
+        int index = 0;
+
+        while (temp2 != null) {
+            temp2.data = arr[index];
+
+            temp2 = temp2.next;
+            index++;
+        }
+        Node t = head;
+
+while (t != null) {
+    System.out.print(t.data + " -> ");
+    t = t.next;
+}
+System.out.println("null");
+    }
 }
