@@ -19,15 +19,30 @@ public class insertionDoubly {
         head.next.next = new Node(30);
         head.next.next.prev = head.next;
         Node newNode=new Node(50);
-        head.prev=newNode;
-        newNode.next=head;
-        newNode.prev=null;
-        newNode=head;
+        //insertion at the start
+        // newNode.next=head;
+        //     head.prev=newNode;
+        
+        // head=newNode;
+        // Node temp=head;
+        // while(temp!=null){
+        //     System.out.println(temp.data);
+        //     temp=temp.next;
+
+
+
+        //insertion at the end
         Node temp=head;
-        while(temp!=null){
-            System.out.println(temp.data);
+        while(temp.next!=null){
             temp=temp.next;
-            
+        }
+        System.out.println("\n printing temp "+temp.data);
+        temp.next=newNode;
+        newNode.prev=temp;
+        Node t=head;
+        while(t!=null){
+            System.out.println(t.data);
+            t=t.next;
         }
     }
 }
