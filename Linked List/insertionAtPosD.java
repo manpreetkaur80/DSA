@@ -11,14 +11,18 @@ public class insertionAtPosD {
         Node temp=head;
         Node newNode = new Node(18);
 
-            for(int i=0 ; i<pos-1 && temp!=null; i++){
+            for(int i=1 ; i<pos-1 && temp!=null; i++){
                 temp=temp.next;
-                
-                newNode.next=temp.next;
-                temp.next=newNode;
-                newNode.next.prev=newNode;
-                newNode.prev=temp;
+                   
             }
+          newNode.next = temp.next;
+            newNode.prev = temp;
+
+            if (temp.next != null) {
+                temp.next.prev = newNode;
+            }
+
+            temp.next = newNode;
             
             Node n=head;
             while(n!=null){
