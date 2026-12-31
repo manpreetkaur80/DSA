@@ -6,24 +6,26 @@ public class insertionAtPosD {
 
         head.next.next = new Node(30);
         head.next.next.prev = head.next;
+        int pos=3;
         int data=50;
         Node temp=head;
         Node newNode = new Node(18);
 
-            newNode.next = temp.next;
-            newNode.prev = temp;
-
-            if (temp.next != null) {
-                temp.next.prev = newNode;
+            for(int i=0 ; i<pos-1 && temp!=null; i++){
+                temp=temp.next;
+                
+                newNode.next=temp.next;
+                temp.next=newNode;
+                newNode.next.prev=newNode;
+                newNode.prev=temp;
             }
-
-            temp.next = newNode;
+            
             Node n=head;
             while(n!=null){
                 System.out.println(n.data);
                 n=n.next;
             }
-            
+
         } 
 
 }
