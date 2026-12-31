@@ -44,5 +44,6 @@ public class insertionDoubly {
             System.out.println(t.data);
             t=t.next;
         }
+        
     }
 }
