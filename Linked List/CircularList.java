@@ -8,9 +8,15 @@ public class CircularList {
         lastNode.next=head;
 
         Node newNode=new Node(12);
+        // newNode.next=head;
+        // lastNode.next=newNode;
+        // head=newNode;
+
+        while(temp.next!=head){
+            temp=temp.next;
+        }
+        temp.next=newNode;
         newNode.next=head;
-        lastNode.next=newNode;
-        head=newNode;
 
         Node t=head;
         do {
