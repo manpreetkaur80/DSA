@@ -14,5 +14,12 @@ public class insertionAtPosC {
        
         newNode.next=temp.next.next;
          temp.next=newNode;
+
+         Node t=head;
+         do {
+            System.out.print(t.data);
+            t = t.next;
+            if (t != head) System.out.print(" -> ");
+        } while (t != head);
     }
 }
