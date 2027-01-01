@@ -6,10 +6,17 @@ public class CircularList {
     Node lastNode=head.next.next.next=new Node(50);
         Node temp=head;
         lastNode.next=head;
+
+        Node newNode=new Node(12);
+        newNode.next=head;
+        lastNode.next=newNode;
+        head=newNode;
+
+        Node t=head;
         do {
-            System.out.print(temp.data);
-            temp = temp.next;
-            if (temp != head) System.out.print(" -> ");
-        } while (temp != head);
+            System.out.print(t.data);
+            t = t.next;
+            if (t != head) System.out.print(" -> ");
+        } while (t != head);
     }
 }
