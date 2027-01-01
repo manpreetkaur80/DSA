@@ -7,17 +7,23 @@ public class deletionCList {
         
         lastNode.next=head;
         Node temp=head;
-    //     lastNode.next=head.next;
+   //     lastNode.next=head.next;
     //     temp=null;
     //    head=lastNode.next;
     //    lastNode.next=head;
         
-        while(temp.next.next!=head){
+        // while(temp.next.next!=head){
+        //     temp=temp.next;
+        // }
+
+        // temp.next=head;
+
+        int pos=2;
+        for(int i=0 ; i<pos-1 ;i++){
             temp=temp.next;
         }
-
-        temp.next=head;
-
+        temp.next=temp.next.next;
+        
        Node t=head;
        do { 
            System.out.println(t.data);
